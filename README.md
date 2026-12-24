@@ -1,31 +1,22 @@
-<div align="center">
+<img width="100%" src="./terminal.svg" alt="Nana Dervis: B.Tech CSE student, from Burkina Faso to Hyderabad"/>
 
-<img width="100%" src="./terminal.svg" alt="Nana Dervis: B.Tech CSE student, from Burkina Faso to Hyderabad. Interests: Python, AI, cybersecurity."/>
+## 🎯 Right now
 
-</div>
+<img width="100%" src="./focus.svg" alt="Building EasyPay. Learning C, English and Telugu. Exploring Python, AI and cybersecurity."/>
 
-## 🛠️ Tech Stack
+## 🚀 Featured project
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,c,ts,git,github,vscode" alt="Tech stack"/>
-</div>
+<a href="https://github.com/nanadervis/easypay"><img width="100%" src="./easypay.svg" alt="EasyPay: personal finance platform with NAYA AI, written in TypeScript"/></a>
 
-## 🚀 Featured Project
+## 🛠️ Tools
 
-### [💰 EasyPay](https://github.com/nanadervis/easypay)
-Personal finance platform to track income, expenses and savings, with **NAYA AI** to help make smarter decisions.
+<p align="center"><img src="https://skillicons.dev/icons?i=python,c,ts,git,github,vscode" alt="Python, C, TypeScript, Git, GitHub, VS Code"/></p>
 
-## 📊 Activity
+## 🐍 My contributions
 
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=nanadervis&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nanadervis&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nanadervis/nanadervis/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/nanadervis/nanadervis/output/snake.svg" alt="Snake eating my contributions"/>
+</picture>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/nanadervis/nanadervis/output/snake.svg" alt="Snake eating my contributions"/>
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:0D1117&height=100&section=footer" alt="footer"/>
+<img width="100%" src="./footer.svg" alt="Learning in public, one commit at a time."/>
