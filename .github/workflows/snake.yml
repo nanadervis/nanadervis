@@ -1,13 +1,10 @@
 name: Generate snake
-
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day / chaque jour
-  workflow_dispatch:       # manual run / lancement manuel
-
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 permissions:
   contents: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -15,10 +12,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: nanadervis
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
-
+          outputs: dist/snake.svg?color_snake=#22d3ee&color_dots=#1e1b4b,#4338ca,#7c3aed,#c026d3,#ec4899
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
